@@ -5,3 +5,5 @@
 
 # lit-tailwindcss-starter kit
 A starter kit for using [Lit](https://lit.dev/) with [Tailwind CSS](https://tailwindcss.com/).
+
+note: importing tailwindcss classes works but any externall @imports like fonts will not work out of the box.
